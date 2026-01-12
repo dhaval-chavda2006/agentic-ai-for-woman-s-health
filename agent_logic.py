@@ -13,7 +13,7 @@ api_key = os.getenv("GOOGLE_API_KEY")
 # --- 1. CONFIGURATION ---
 # Initialize the LLM (Gemini 1.5 Flash)
 # Ensure you have your API Key set in your environment variables
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", google_api_key="AIzaSyAHv1-wgv-e-gNlkW-H5rbKDr3bkCdLsGM",temperature=0.7)
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", google_api_key=os.getenv("GOOGLE_API_KEY"),temperature=0.7)
 
 # --- 2. DEFINE THE AGENT STATE ---
 class AgentState(TypedDict):
@@ -128,4 +128,5 @@ if __name__ == "__main__":
         response = llm.invoke("Testing connection. Reply with 'Success!'")
         print(f"Connection Status: {response.content}")
     except Exception as e:
+
         print(f"Connection Failed: {e}")

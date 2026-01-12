@@ -1,7 +1,7 @@
 ## Proactive Health Guardian
 Hera-Agent is an End-to-End Agentic AI solution designed to close the gap in women's hormonal health. Unlike static tracking apps, Hera-Agent uses a multi-node reasoning graph to monitor vitals, predict hormonal phases, and provide autonomous triage and coaching.
 
-## 🌟 Key Features
+##  Key Features
 Autonomous Phase Prediction: Automatically calculates the current hormonal phase (Menstrual, Follicular, Ovulatory, Luteal) based on historical cycle data.
 
 Proactive Anomaly Detection: Monitors stress levels, sleep patterns, and physical symptoms to identify health "red flags" before they escalate.
